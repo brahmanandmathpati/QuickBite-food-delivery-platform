@@ -1,4 +1,3 @@
-@'
 duckdb
 pandas
 numpy
@@ -8,5 +7,4 @@ scikit-learn
 joblib
 streamlit
 google-genai
-'@ | Set-Content -Path requirements.txt -Encoding ascii
 python-dotenv
