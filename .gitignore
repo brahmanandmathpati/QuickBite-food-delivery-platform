@@ -2,5 +2,4 @@
 data/raw/
 __pycache__/
 .venv/
-quickbite.duckdb
 .env
